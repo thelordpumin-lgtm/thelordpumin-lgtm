@@ -25,9 +25,11 @@ I build web and mobile apps and am interested in software development, networkin
 
 A React dashboard for room connectivity, MikroTik RouterOS management, and internet billing. It includes access logs and sign-in alert triage. Tested with a RouterOS lab connection. Production deployment is unverified.
 
-### [ToothLane (Tood Lane)](https://github.com/thelordpumin-lgtm/it-internship-portfolio/tree/main/toothlane)
+### [SnapQuest AI](https://github.com/thelordpumin-lgtm/it-internship-portfolio/tree/main/toothlane)
 
-An Expo photo challenge app that uses Gemini to identify objects in mission photos. Web, Android, and iOS exports passed. Camera and live Gemini checks for the current build are pending.
+**AI-Powered Object Recognition and Photo Challenge Application**
+
+A React Native and Expo app that submits mission photos to a Node.js REST API and uses Gemini to identify objects and verify missions. In development. Web, Android, and iOS exports passed. Camera and live Gemini checks are pending.
 
 ### [Personal AI Agent for Windows](https://github.com/thelordpumin-lgtm/it-internship-portfolio/tree/main/personal-ai-agent)
 
