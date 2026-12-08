@@ -21,6 +21,10 @@ I build web and mobile apps and am interested in software development, networkin
 
 ## Featured Projects
 
+### [Rungarun Minimart — Retail Management and Member Loyalty](https://github.com/thelordpumin-lgtm/it-internship-portfolio/tree/main/rungarun)
+
+A Systems Analysis team project with a React web app for store sales and inventory and an Expo mobile app for member points and purchase history. I contributed to both applications and wrote a substantial portion of the project documentation.
+
 ### [Dormitory Internet Network Management](https://github.com/thelordpumin-lgtm/it-internship-portfolio/tree/main/dormitory-network)
 
 A React dashboard for room connectivity, MikroTik RouterOS management, and internet billing. It includes access logs and sign-in alert triage. Tested with a RouterOS lab connection. Production deployment is unverified.
@@ -34,7 +38,3 @@ A React Native and Expo app that submits mission photos to a Node.js REST API an
 ### [Personal AI Agent for Windows](https://github.com/thelordpumin-lgtm/it-internship-portfolio/tree/main/personal-ai-agent)
 
 An Electron workspace that stores chat history and drafts locally in SQLite. Desktop tests passed. Live AI provider validation and local agent tools are pending.
-
-### ROT13 + QR Code
-
-An earlier Python utility for ROT13 text transformations and QR code generation. Source code is currently unavailable for review.
